@@ -50,6 +50,12 @@ https://www.lovelydayevent.fr/*        https://lovelydayevent.fr/:splat         
 /en/mai-rufus                           /en/weddings/      301
 /marie-martin                           /weddingbook-exemples-de-mariages/         301
 /en/marie-martin                        /en/weddings/      301
+/anna-raphael                           /weddingbook-exemples-de-mariages/         301
+/christelleedouard                      /weddingbook-exemples-de-mariages/         301
+/weddingbook-exemples-de-mariages/page/* /weddingbook-exemples-de-mariages/        301
+/wp-content/*                           /                                         301
+/wp-json/*                              /                                         301
+/wp-includes/*                          /                                         301
 R
 cat $S/en_redirects.txt >> $S/.build/_redirects
 cat >> $S/.build/_redirects <<'R'
