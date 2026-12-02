@@ -1029,7 +1029,7 @@ def p_prestations(c):
 <section class="section" id="formules">
   <div class="wrap stack-lg">
     <div class="split formules-head">
-      <div class="s-img-sm reveal">{c.img("alexandra-porte-yoshi-power-shot", t("Alexandra Ambert, sourire aux lèvres, passe la tête par une porte", "Alexandra Ambert peeking round a door with a smile"), "ratio-tall")}</div>
+      <div class="s-img-sm reveal">{c.img("alexandra-ambert-portrait-nb", t("Portrait en noir et blanc d'Alexandra Ambert, wedding planner à Bordeaux", "Black and white portrait of Alexandra Ambert, wedding planner in Bordeaux"), "ratio-tall")}</div>
       <div class="s-txt stack">
         {leaf(c, 2, "leaf--title leaf--start")}
         <span class="label">{t("Accompagnements", "Services")}</span>
