@@ -797,7 +797,7 @@ def p_index(c):
 <section class="section section--tight">
   <div class="wrap mosaic">
     <div class="m-a reveal">{vid(c, "ceremonie-chaises-rubans", t("Allée de cérémonie, rubans blancs dans le vent", "Ceremony aisle, white ribbons in the breeze"))}</div>
-    <div class="m-b reveal">{vid(c, "mariee-eventail", t("La mariée à l'éventail, ses témoins arrangent la traîne", "The bride with a fan as her bridesmaids arrange the train"))}</div>
+    <div class="m-b reveal">{c.img("MariageChateauGrattequina_TristanPerrier_NA-198", t("Panneau de bienvenue fleuri", "Floral welcome sign"), "ratio-tall")}</div>
     <div class="m-c reveal">{vid(c, "bougies-table", t("Bougies et fleurs blanches sur la table de réception", "Candles and white flowers on the reception table"))}</div>
   </div>
 </section>
