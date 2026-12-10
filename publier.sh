@@ -58,6 +58,8 @@ https://www.lovelydayevent.fr/*        https://lovelydayevent.fr/:splat         
 /wp-includes/*                          /                                         301
 R
 cat $S/en_redirects.txt >> $S/.build/_redirects
+# Pages cachées (aucun lien, hors sitemap) : copiées telles quelles
+cp -r $S/extras/. $S/.build/
 cat >> $S/.build/_redirects <<'R'
 # Restes de WordPress (étiquettes, catégories, flux, pagination)
 /tag/*                                  /les-idees-de-lovely-day-inspirations/    301
